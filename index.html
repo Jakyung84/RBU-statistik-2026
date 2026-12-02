@@ -1,76 +1,41 @@
 <!doctype html><html lang="sv"><head><meta charset="utf-8"><title>Statistik SoMe RBU 2026</title><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <style>
+/* Moderne: blush-cream page, one deep-indigo hero band, flat surfaces, 4px corners */
 :root{
-  --ink:#1C1C1A;
-  --paper:#F4F2EE;
-  --surface:#FFFFFF;
-  --line:#DFDBD3;
-  --line-soft:#EBE7E0;
-  --text:#22221F;
-  --text-2:#5C5A54;
-  --text-3:#84817A;
-  --rbu:#E13A11;
-  --rbu-soft:#FBE7E0;
-  --c-fb:#2E6FD9;
-  --c-ig:#C6248F;
-  --c-li:#0E7C66;
-  --gul:#D79A00;
-  --pos:#1B7A55;
-  --neg:#A6412A;
-  --dark-ground:#1C1C1A;
-  --dark-ground-2:#2A2926;
-  --on-dark:#F2EFE9;
-  --on-dark-2:#A9A69E;
-  --shadow:0 1px 2px rgba(28,28,26,.06);
-  --radius:10px;
-  --maxw:1140px;
+  color-scheme:light;
+  --ink:#000647;
+  --paper:#f3eae5;
+  --surface:#ffffff;
+  --line:#cfc7c5;
+  --line-soft:#e6dbd5;
+  --text:#3e3c43;
+  --text-2:#4a4850;
+  --text-3:#5f5c66;
+  --rbu:#a8274f;
+  --rbu-soft:#fdd7f5;
+  --coral:#ff7e85;
+  --violet:#0e1889;
+  --magenta:#dd59cf;
+  --sunset:#ff7399;
+  --c-fb:#0e1889;
+  --c-ig:#9c2291;
+  --c-li:#206871;
+  --gul:#ffa541;
+  --pos:#185636;
+  --neg:#8a2a1c;
+  --dark-ground:#000647;
+  --dark-ground-2:#0e1889;
+  --on-dark:#ffffff;
+  --on-dark-2:#c9cbe6;
+  --shadow:none;
+  --radius:4px;
+  --maxw:1200px;
+  --f-display:"Mabry Pro","Inter","General Sans",system-ui,sans-serif;
+  --f-body:"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --paper:#141412;
-    --surface:#1F1E1B;
-    --line:#39372F;
-    --line-soft:#2C2A25;
-    --text:#EDEAE3;
-    --text-2:#B4B0A6;
-    --text-3:#8B877D;
-    --rbu:#FF6136;
-    --rbu-soft:#3A1A10;
-    --c-fb:#6EA0F5;
-    --c-ig:#F065B9;
-    --c-li:#3FBF9F;
-    --gul:#F0BE3A;
-    --pos:#4FBE8C;
-    --neg:#E0785C;
-    --dark-ground:#0F0F0D;
-    --dark-ground-2:#1F1E1B;
-    --shadow:0 1px 2px rgba(0,0,0,.4);
-  }
-}
-:root[data-theme="dark"]{
-  --paper:#141412;
-  --surface:#1F1E1B;
-  --line:#39372F;
-  --line-soft:#2C2A25;
-  --text:#EDEAE3;
-  --text-2:#B4B0A6;
-  --text-3:#8B877D;
-  --rbu:#FF6136;
-  --rbu-soft:#3A1A10;
-  --c-fb:#6EA0F5;
-  --c-ig:#F065B9;
-  --c-li:#3FBF9F;
-  --gul:#F0BE3A;
-  --pos:#4FBE8C;
-  --neg:#E0785C;
-  --dark-ground:#0F0F0D;
-  --dark-ground-2:#1F1E1B;
-  --shadow:0 1px 2px rgba(0,0,0,.4);
-}
-
 *{box-sizing:border-box}
 body{
   margin:0;
@@ -313,16 +278,65 @@ footer b{color:var(--on-dark);font-weight:600}
   .controls{position:static}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ---------- Moderne overrides ---------- */
+body{font-family:var(--f-body);background:var(--paper);color:var(--text)}
+h1,h2,h3{font-family:var(--f-display);font-weight:500;letter-spacing:0}
+h2{font-size:clamp(1.7rem,3.2vw,2.4rem);line-height:1.06;
+  background:linear-gradient(90deg,var(--violet),var(--magenta) 55%,var(--sunset));
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+h3{font-size:1.25rem}
+.hero{padding-block:72px 56px}
+.hero h1{font-size:clamp(2.4rem,6.4vw,5.2rem);line-height:.95;font-weight:500}
+.hero h1 .per{color:var(--coral)}
+.eyebrow,.ctrl-label,.kpi .k-lab,.r-val .rv-lab,thead th,.bar .tag,.pill,.sf-field label{letter-spacing:.2em;font-family:var(--f-display);font-weight:500}
+.chip,.btn,select{font-family:var(--f-display);font-weight:500;letter-spacing:.08em;border-radius:4px}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn-primary{background:var(--coral);color:var(--ink)}
+.btn-ghost{background:var(--surface);border-color:var(--ink);color:var(--ink)}
+.pill{border-radius:4px;background:var(--rbu-soft);color:var(--violet)}
+.kpi,.card,.chart-card,.status-form,.tbl-scroll,.readout{box-shadow:none;border-color:transparent}
+.kpi .k-val,.readout .r-month .m-name,.r-val .rv-num,.cmp-delta,.quote,ol.recs li::before{font-family:var(--f-display);font-weight:500}
+.readout .r-month{background:var(--ink)}
+.r-comment{border-left-color:var(--coral)}
+.quote{border-left-color:var(--coral)}
+section{padding-block:56px}
+section + section{border-top:none}
+#webben,#slutsats{background:transparent}
+.dark-card{background:var(--ink)}
+.dark-card h3{color:var(--coral)}
+.dark-card p b{color:#fff}
+#malgrupp .card:nth-child(1){background:#fdd5c3}
+#malgrupp .card:nth-child(2){background:#fdd7f5}
+#slutsats .grid3 .card:nth-child(1){background:#bdedd5}
+#slutsats .grid3 .card:nth-child(2){background:#fdd5c3}
+#slutsats .grid3 .card:nth-child(3){background:#fdd7f5}
+#malgrupp .card p,#slutsats .grid3 .card p{color:var(--text)}
+.bar .track{background:var(--line-soft)}
+footer{background:var(--ink)}
+:focus-visible{outline:2px solid var(--violet)}
+.hero :focus-visible,footer :focus-visible{outline-color:#fff}
+.controls{background:color-mix(in srgb,var(--paper) 94%,transparent)}
+.bar .tag{letter-spacing:.06em;width:70px;white-space:nowrap}
+details.lasmer{margin-top:6px}
+details.lasmer > summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:6px;font-family:var(--f-display);font-weight:500;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--violet);padding:4px 0}
+details.lasmer > summary::-webkit-details-marker{display:none}
+details.lasmer > summary::before{content:"+";font-size:1rem;line-height:1}
+details.lasmer[open] > summary::before{content:"\2212"}
+details.lasmer[open] > summary{margin-bottom:8px}
+details.lasmer > p + p,details.lasmer > .sec-note + .sec-note{margin-top:10px}
+details.lasmer.on-dark > summary{color:var(--coral)}
+.r-comment p{margin:0}
 </style>
 
 <header class="hero">
   <div class="wrap">
     <p class="eyebrow">Rapport och insikter &nbsp;·&nbsp; Interaktiv trenduppföljning</p>
-    <h1>Helhetsrapport RBU<span class="per">Januari–september 2026</span></h1>
+    <h1>Helhetsrapport RBU<span class="per">Januari–november 2026</span></h1>
     <p class="sub">Facebook, Instagram och LinkedIn i samma vy. Välj kanal och mätetal så räknas nyckeltal, kurva och jämförelse om direkt. Siffrorna kommer från Meta Business Suite, LinkedIns exporter, Later, Google Analytics och Mailchimp.</p>
     <div class="hero-foot">
       <span><b>3 kanaler</b> · Facebook, Instagram, LinkedIn</span>
-      <span><b>9 månader</b> · januari–september 2026</span>
+      <span><b>11 månader</b> · januari–november 2026</span>
       <span><b>Källa</b> · Meta Business Suite, LinkedIn Analytics, Later, Google Analytics, Mailchimp</span>
     </div>
   </div>
@@ -353,6 +367,7 @@ footer b{color:var(--on-dark);font-weight:600}
     <div class="ctrl-group">
       <label class="switch"><input type="checkbox" id="indexed"> Index (jan = 100)</label>
       <label class="switch"><input type="checkbox" id="nojuly"> Räkna bort juli</label>
+      <label class="switch"><input type="checkbox" id="logscale" checked> Visa skillnader tydligare</label>
     </div>
   </div>
 </div>
@@ -393,13 +408,14 @@ footer b{color:var(--on-dark);font-weight:600}
       <div class="chart-top">
         <div>
           <h3 id="chartTitle">Utveckling över tid</h3>
-          <p class="chart-hint" id="chartSub">Januari–september 2026</p>
+          <p class="chart-hint" id="chartSub">Januari–november 2026</p>
         </div>
         <div class="legend" id="legend"></div>
       </div>
-      <div id="chartBox" tabindex="0" role="img" aria-label="Linjediagram över perioden januari till september 2026. Använd vänster- och högerpil för att stega mellan månader."></div>
+      <div id="chartBox" tabindex="0" role="img" aria-label="Linjediagram över perioden januari till november 2026. Använd vänster- och högerpil för att stega mellan månader."></div>
       <p class="chart-hint">Peka på diagrammet eller använd piltangenterna för att läsa av en månad.</p>
-      <p class="r-comment" id="clickNote" style="margin-top:12px" hidden><b>Så ska klicken läsas.</b> Metas länkklick räknar bara klick på länkar som ligger direkt i ett inlägg. Sedan våren hänvisar RBU oftast till bio-länken i stället, och de klicken syns bara i Later: 346 knappklick och 173 inläggsklick januari–september, med toppar i försommaren, augusti och september. Nedgången i Metas kurva visar alltså att länkarna flyttat, inte att intresset minskat.</p>
+      <p class="chart-hint" id="scaleHint" hidden></p>
+      <div class="r-comment" id="clickNote" style="margin-top:12px" hidden><p><b>Så ska klicken läsas.</b> Facebook och Instagram fick 5 556 länkklick januari–november, varav 596 via bio-länken. Färre klick per inlägg hänger ihop med att innehållet ändrats mot film och vittnesmål.</p><details class="lasmer"><summary>Läs mer</summary><p>Metas länkklick räknar bara klick på länkar som ligger direkt i ett inlägg. Sedan våren hänvisar RBU ofta till bio-länken på Instagram i stället, och de klicken syns bara i Later. Sammanslaget blev det 5 556 länkklick från Facebook och Instagram januari–november, varav 596 via bio-länken. Bio-länken förklarar en del av nedgången efter februari, men inte hela. Resten hänger ihop med att innehållet ändrats mot film, vittnesmål och opinion som ska ses och delas snarare än klickas på, vilket gett mångdubbelt fler visningar. Det mått som bäst visar faktiska besök är Google Analytics: cirka 5 500 personer kom till rbu.se från Facebook och Instagram 1 januari–2 oktober.</p></details></div>
     </div>
 
     <div class="readout" id="readout"></div>
@@ -407,7 +423,8 @@ footer b{color:var(--on-dark);font-weight:600}
 
   <section id="manad">
     <div class="sec-head"><h2>Månad för månad</h2></div>
-    <p class="sec-note">Samtliga nyckeltal per kanal. Instagrams visningar är IG:s egen andel ur Metas nedbrytning, inte det kombinerade totaltalet. LinkedIns nya följare finns per månad för hela perioden. Sidvisningar på LinkedIn är räknade från LinkedIns besöksexport, dag för dag. LinkedIns innehållssiffror kommer från LinkedIns innehållsexport, räknade per kalendermånad. Räckvidd och unika visningar summeras inte för perioden, eftersom samma person kan nås under flera månader.</p>
+    <p class="sec-note" style="margin-bottom:8px">Alla nyckeltal per kanal och månad. Räckvidd summeras inte för perioden, eftersom samma person kan nås flera månader.</p>
+    <details class="lasmer"><summary>Läs mer</summary><p class="sec-note">Samtliga nyckeltal per kanal. Instagrams visningar är IG:s egen andel ur Metas nedbrytning, inte det kombinerade totaltalet. LinkedIn är inlagt till och med 29 november. LinkedIns nya följare finns per månad för hela perioden. Sidvisningar på LinkedIn är räknade från LinkedIns besöksexport, dag för dag. LinkedIns innehållssiffror kommer från LinkedIns innehållsexport, räknade per kalendermånad. Räckvidd och unika visningar summeras inte för perioden, eftersom samma person kan nås under flera månader.</p></details>
     <div id="tables"></div>
   </section>
 
@@ -475,12 +492,13 @@ footer b{color:var(--on-dark);font-weight:600}
       <textarea id="expRaw" readonly spellcheck="false" aria-label="Exporterad tabell som text"></textarea>
     </details>
 
-    <p class="sec-note" style="margin-top:18px">LinkedIns nya följare finns per månad för hela perioden, totalt 128 januari–september. LinkedIns sidvisningar finns per månad för hela perioden, totalt 478 januari–september.</p>
+    <p class="sec-note" style="margin-top:18px">LinkedIns nya följare finns per månad för hela perioden, totalt 141 januari–november. LinkedIns sidvisningar finns per månad för hela perioden, totalt 502 januari–november.</p>
   </section>
 
   <section id="fore-efter">
     <div class="sec-head"><h2>Före och efter mars</h2><span class="pill" id="cmpScope">Facebook</span></div>
-    <p class="sec-note" id="cmpNote">Snittvärde per månad mars–september jämfört med snittvärde per månad januari–februari, räknat direkt från månadssiffrorna ovan. Månader utan värde i underlaget räknas inte med.</p>
+    <p class="sec-note" id="cmpNote" style="margin-bottom:8px">Snitt per månad mars–november jämfört med januari–februari.</p>
+    <details class="lasmer"><summary>Läs mer</summary><p class="sec-note" id="cmpMore"></p></details>
     <div class="cmp" id="cmp"></div>
   </section>
 
@@ -515,19 +533,19 @@ footer b{color:var(--on-dark);font-weight:600}
       <button type="button" class="btn btn-ghost" id="nsEdit">Uppdatera namninsamlingen</button>
       <span class="exp-status" id="nsStamp"></span>
     </div>
-    <p class="sec-note" style="margin-top:14px">Namninsamlingen är kampanjens tydligaste resultat utanför sociala medier: människor som har tagit ställning med sitt namn. <span id="nsAndelText">Ungefär 40 % av alla underskrifter har kommit in under de senaste tre månaderna</span>, samma period som topparna i augusti och september.</p>
+    <p class="sec-note" style="margin-top:14px">Namninsamlingen är kampanjens tydligaste resultat utanför sociala medier: människor som har tagit ställning med sitt namn. <span id="nsAndelText"></span></p>
     <div class="grid2">
       <div class="card">
         <span class="pill">Bästa innehållet</span>
         <h3 style="margin-top:10px">Filmklipp och medlemsvittnesmål</h3>
-        <p>Inlägget den 28 maj, ett filmklipp om assistansbedömningar av barns påklädning, var vårens starkaste på LinkedIn: <b>2 180 visningar, 131 klick, 61 gillamarkeringar och 12 delningar</b>, långt över snittet. Bara inlägget den 17 augusti, ”Om jag som förälder inte finns kvar en dag, vem tar då striden?”, har nått fler under året, med 2 231 visningar.</p>
-        <p class="quote">”…räknas ofta bara de mest integritetsnära delarna av påklädningen som grundläggande behov…”</p>
+        <p>Filmklippet om assistansbedömningar av barns påklädning den 28 maj var vårens starkaste LinkedIn-inlägg.</p>
+        <details class="lasmer"><summary>Läs mer</summary><p>Inlägget den 28 maj, ett filmklipp om assistansbedömningar av barns påklädning, var vårens starkaste på LinkedIn: <b>2 180 visningar, 131 klick, 61 gillamarkeringar och 12 delningar</b>, långt över snittet. Bara inlägget den 17 augusti, ”Om jag som förälder inte finns kvar en dag, vem tar då striden?”, har nått fler under året, med 2 231 visningar.</p><p class="quote">”…räknas ofta bara de mest integritetsnära delarna av påklädningen som grundläggande behov…”</p></details>
       </div>
       <div class="card dark-card">
         <h3>Länkklicken som Meta inte ser</h3>
-        <p>Metas mått räknar bara klick på länkar som ligger direkt i ett inlägg, inte klick via bio-länken som RBU hanterar i Later. Därför ser Metas länkklick ut att falla efter mars, trots att allt annat växer.</p>
-        <p>Bio-länken <b>linkin.bio/rburiks</b> fick 1 januari–30 september <b>590 sidvisningar, 346 knappklick och 173 inläggsklick</b>. Trafiken har haft tre tydliga toppar: försommaren kring Minuter-starten, augusti och september.</p>
-        <p>I september var klickfrekvensen 65 %, mot 28 % under januari–juli. De som hittar till bio-länken klickar alltså oftare vidare än förut. Septembertoppen kom den 23 september, samma dag som VAB-inlägget.</p>
+        <p>Klick via bio-länken på Instagram syns inte i Metas siffror. Bio-länken fick <b>690 sidvisningar och 403 knappklick</b> januari–november.</p>
+        <details class="lasmer on-dark"><summary>Läs mer</summary><p>Metas mått räknar bara klick på länkar som ligger direkt i ett inlägg, inte klick via bio-länken som RBU hanterar i Later. Därför ser Metas länkklick ut att falla efter mars, trots att allt annat växer.</p><p>Bio-länken <b>linkin.bio/rburiks</b> fick 1 januari–30 november <b>690 sidvisningar, 403 knappklick och 193 inläggsklick</b>. Trafiken har haft tydliga toppar i försommaren kring Minuter-starten, i augusti och i september.</p><p>I september var klickfrekvensen 65 %, mot 28 % under januari–juli. De som hittar till bio-länken klickar alltså oftare vidare än förut. Septembertoppen kom den 23 september, samma dag som VAB-inlägget. I oktober blev det 85 sidvisningar, 53 knappklick och 17 inläggsklick, med toppar kring 15–16 och 22 oktober. Klickfrekvensen landade på 29 %, samma nivå som före september. I november var bio-länken nästan stilla: 15 sidvisningar, 4 knappklick och 3 inläggsklick. Klicktoppen kring 23 november gick alltså inte via bio-länken utan via länkar direkt i inläggen.</p></details>
+
       </div>
     </div>
   </section>
@@ -541,44 +559,72 @@ footer b{color:var(--on-dark);font-weight:600}
       <div class="kpi"><div class="k-lab">Bli medlem-sidan</div><div class="k-val" style="--kc:var(--rbu)">4 310</div><div class="k-meta">visningar, 4 055 användare</div></div>
       <div class="kpi"><div class="k-lab">Bli medlem, avvisning</div><div class="k-val" style="--kc:var(--pos)">5,5 %</div><div class="k-meta">nästan alla stannar kvar på sidan</div></div>
     </div>
-    <p class="sec-note" style="margin-top:16px">Sidan för kampanjen Minuter, ”Barns rätt till ett värdigt liv mäts inte i minuter”, är den näst mest besökta sidan på hela rbu.se efter startsidan. Var åttonde besökare på webbplatsen i år (12,4 %) har varit inne på den, och de stannar längre där än på startsidan, i snitt 20 sekunder mot 15. Bli medlem-sidan har låg avvisningsfrekvens, vilket betyder att de som hamnar där läser vidare. Siffran för Facebook och Instagram är ungefärlig, eftersom samma person kan ha kommit via flera länkar.</p>
+    <p class="sec-note" style="margin-top:16px;margin-bottom:8px">Minuter-sidan är den näst mest besökta sidan på rbu.se, och besöken på webbplatsen har ökat med 34 % hittills i år.</p>
+    <details class="lasmer"><summary>Läs mer</summary><p class="sec-note">Sidan för kampanjen Minuter, ”Barns rätt till ett värdigt liv mäts inte i minuter”, är den näst mest besökta sidan på hela rbu.se efter startsidan. Var åttonde besökare på webbplatsen i år (12,4 %) har varit inne på den, och de stannar längre där än på startsidan, i snitt 20 sekunder mot 15. Bli medlem-sidan har låg avvisningsfrekvens, vilket betyder att de som hamnar där läser vidare. Siffran för Facebook och Instagram är ungefärlig, eftersom samma person kan ha kommit via flera länkar.</p><p class="sec-note" style="margin-top:10px">Uppdatering i början av november: hittills i år har rbu.se haft cirka 53 000 aktiva användare och 77 000 sidvisningar. Det är 34 respektive 37 % fler än under föregående period av samma längd. Årets tydligaste topp på webben kom i juni, samtidigt som Minuter-kampanjen och Almedalen. Minuter-sidan drar fortfarande besök: den senaste veckan fick den 113 visningar, 66 % fler än veckan innan, och Bli medlem-sidan 222 visningar.</p></details>
+    <h3 style="margin-top:28px">November 2026</h3>
+    <div class="metrics4">
+      <div class="kpi"><div class="k-lab">Besökare</div><div class="k-val" style="--kc:var(--rbu)">cirka 4 100</div><div class="k-meta">4 584 enligt Google Analytics, varav 502 skräptrafik</div></div>
+      <div class="kpi"><div class="k-lab">Från Facebook och Instagram</div><div class="k-val" style="--kc:var(--rbu)">cirka 990</div><div class="k-meta">aktiva användare via länkar</div></div>
+      <div class="kpi"><div class="k-lab">Bli medlem-sidan</div><div class="k-val" style="--kc:var(--rbu)">1 100</div><div class="k-meta">visningar, 2,3 % avvisning</div></div>
+      <div class="kpi"><div class="k-lab">Minuter-sidan</div><div class="k-val" style="--kc:var(--rbu)">228</div><div class="k-meta">visningar, 221 användare</div></div>
+    </div>
+    <p class="sec-note" style="margin-top:16px;margin-bottom:8px">I november kom ungefär var fjärde besökare på rbu.se från Facebook och Instagram. Toppen den 21 november består troligen av skräptrafik, inte riktiga besökare.</p>
+    <details class="lasmer"><summary>Läs mer</summary><p class="sec-note">Från Google Analytics för rbu.se, 1–30 november 2026. Webbplatsen hade 4 584 aktiva användare och 5 259 sessioner. Av dem kom 502 från trafficheap.com, en känd källa för skräptrafik från robotar: alla var nya besökare och nästan ingen lämnade sidan direkt. Räknat utan dem var det cirka 4 100 besökare. Från Facebook och Instagram kom cirka 990 användare (fb/paid 876, facebook.com 70, ig/paid 39). Trafiken märkt ”paid” kommer från länkar som är märkta så i Later, inte från annonser. Den 21 november hade webbplatsen cirka 650 besökare på en dag, mot normalt 100–250. Toppen består nästan bara av nya besökare och är ungefär lika stor som de 502 besöken från trafficheap.com, så den är med stor sannolikhet samma skräptrafik. Utan den låg besöken jämnt på 100–250 per dag under november. Bli medlem-sidan var den mest besökta efter startsidan, med 1 100 visningar och bara 2,3 % avvisning.</p></details>
   </section>
 
   <section id="linkedin-tillvaxt">
-    <div class="sec-head"><h2>LinkedIn: följare och besök</h2><span class="pill">Januari–september</span></div>
-    <p class="sec-note">Från LinkedIns sidanalys och besöksexport, 1 januari–30 september 2026. Unika besökare är summerade per månad, så samma person kan räknas i flera månader.</p>
+    <div class="sec-head"><h2>LinkedIn: följare och besök</h2><span class="pill">Januari–november</span></div>
+    <p class="sec-note">Från LinkedIns följarexport och besöksexport, 1 januari–29 november 2026. Unika besökare är summerade per månad, så samma person kan räknas i flera månader.</p>
     <div class="metrics4">
-      <div class="kpi"><div class="k-lab">Följare totalt</div><div class="k-val" style="--kc:var(--c-li)">686</div><div class="k-meta">30 september</div></div>
-      <div class="kpi"><div class="k-lab">Nya följare</div><div class="k-val" style="--kc:var(--c-li)">128</div><div class="k-meta">januari–september</div></div>
-      <div class="kpi"><div class="k-lab">Sidvisningar</div><div class="k-val" style="--kc:var(--c-li)">478</div><div class="k-meta">januari–september</div></div>
-      <div class="kpi"><div class="k-lab">Unika besökare</div><div class="k-val" style="--kc:var(--c-li)">233</div><div class="k-meta">summa per månad</div></div>
+      <div class="kpi"><div class="k-lab">Följare totalt</div><div class="k-val" style="--kc:var(--c-li)">700</div><div class="k-meta">1 december</div></div>
+      <div class="kpi"><div class="k-lab">Nya följare</div><div class="k-val" style="--kc:var(--c-li)">141</div><div class="k-meta">januari–november</div></div>
+      <div class="kpi"><div class="k-lab">Sidvisningar</div><div class="k-val" style="--kc:var(--c-li)">502</div><div class="k-meta">januari–november</div></div>
+      <div class="kpi"><div class="k-lab">Unika besökare</div><div class="k-val" style="--kc:var(--c-li)">248</div><div class="k-meta">summa per månad</div></div>
     </div>
     <div class="tbl-scroll" style="margin-top:18px">
       <table>
-        <caption><span class="dot" style="background:var(--c-li)"></span>LinkedIn per månad · januari–september 2026</caption>
-        <thead><tr><th>Mått</th><th>Jan</th><th>Feb</th><th>Mar</th><th>Apr</th><th>Maj</th><th>Jun</th><th>Jul</th><th>Aug</th><th>Sep</th><th>Totalt</th></tr></thead>
-        <tbody><tr><th scope="row">Nya följare</th><td>2</td><td>15</td><td>18</td><td>13</td><td>17</td><td>16</td><td>16</td><td>10</td><td>21</td><td class="tot">128</td></tr><tr><th scope="row">Sidvisningar</th><td>25</td><td>59</td><td>65</td><td>50</td><td>47</td><td>136</td><td>16</td><td>22</td><td>58</td><td class="tot">478</td></tr><tr><th scope="row">Unika besökare</th><td>15</td><td>21</td><td>29</td><td>22</td><td>21</td><td>72</td><td>13</td><td>15</td><td>25</td><td class="tot">233</td></tr></tbody>
+        <caption><span class="dot" style="background:var(--c-li)"></span>LinkedIn per månad · januari–november 2026</caption>
+        <thead><tr><th>Mått</th><th>Jan</th><th>Feb</th><th>Mar</th><th>Apr</th><th>Maj</th><th>Jun</th><th>Jul</th><th>Aug</th><th>Sep</th><th>Okt</th><th>Nov</th><th>Totalt</th></tr></thead>
+        <tbody><tr><th scope="row">Nya följare</th><td>2</td><td>15</td><td>18</td><td>13</td><td>17</td><td>16</td><td>16</td><td>10</td><td>21</td><td>4</td><td>9</td><td class="tot">141</td></tr><tr><th scope="row">Sidvisningar</th><td>25</td><td>59</td><td>65</td><td>50</td><td>47</td><td>136</td><td>16</td><td>22</td><td>58</td><td>9</td><td>15</td><td class="tot">502</td></tr><tr><th scope="row">Unika besökare</th><td>15</td><td>21</td><td>29</td><td>22</td><td>21</td><td>72</td><td>13</td><td>15</td><td>25</td><td>6</td><td>9</td><td class="tot">248</td></tr></tbody>
       </table>
     </div>
-    <p class="sec-note" style="margin-top:16px">Juni sticker ut med nästan tre gånger så många besök som någon annan månad, samma period som Almedalen och kampanjen Minuter. September gav årets flest nya följare (21), och besöken tog sig tillbaka till vårens nivå efter en svag sommar. Av alla sidvisningar skedde 271 via mobil och 207 via dator, men i september var det omvänt: 37 via dator och 21 via mobil.</p>
-    <p class="sec-note" style="margin-top:10px">Följarna är geografiskt koncentrerade: Stockholmsregionen 315 (45,9 %), Malmöregionen 59 (8,6 %), Göteborgsregionen 46 (6,7 %). Största branscherna är offentlig förvaltning 125 (18,2 %), sjukhus och hälsovård 69 (10,1 %) och ideella organisationer 60 (8,7 %).</p>
+    <p class="sec-note" style="margin-top:16px;margin-bottom:8px">Juni var årets starkaste månad för besök och oktober den svagaste. Nästan varannan följare finns i Stockholmsområdet, och drygt var fjärde har en chefs- eller ledningsroll.</p>
+    <details class="lasmer"><summary>Läs mer</summary><p class="sec-note">Juni sticker ut med nästan tre gånger så många besök som någon annan månad, samma period som Almedalen och kampanjen Minuter. September gav årets flest nya följare (21), och besöken tog sig tillbaka till vårens nivå efter en svag sommar. Oktober blev årets svagaste månad, med 9 sidvisningar och 4 nya följare, samtidigt som bara två inlägg publicerades. Av alla sidvisningar skedde 272 via mobil och 215 via dator. Under hösten har det vänt: i september kom 37 av 58 besök via dator och i oktober 8 av 9. I november återhämtade sig siffrorna något, med 15 sidvisningar och 9 nya följare.</p><p class="sec-note" style="margin-top:10px">Följarna är geografiskt koncentrerade: Stockholmsregionen 319, Malmöregionen 60 och Göteborgsregionen 47, vilket betyder att nästan varannan följare finns i Stockholmsområdet. Största branscherna är offentlig förvaltning 130, sjukhus och hälsovård 69 och ideella organisationer 60. Vanligaste funktionerna är företagsutveckling 90, drift 47 och media och kommunikation 45. Av dem som angett yrkesnivå har drygt var fjärde (160 av 560) en chefs- eller ledningsroll, vilket gör LinkedIn till den kanal där RBU når beslutsfattare. Siffrorna är avlästa i slutet av november.</p></details>
+  </section>
+
+  <section id="malgrupp">
+    <div class="sec-head"><h2>Vilka vi når på Meta</h2><span class="pill">Oktober 2026</span></div>
+    <p class="sec-note">Följarnas sammansättning enligt Meta Business Suite, avläst i början av november. Totalt 6 619 följare på Facebook och 2 530 på Instagram.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3 style="color:var(--c-fb)">Facebook</h3>
+        <p><b>74,5 % kvinnor</b> och 25,5 % män. Största åldersgruppen är 45–54 år, följd av 55–64 år. Publiken är något äldre än på Instagram, vilket passar innehåll riktat till föräldrar, mor- och farföräldrar och yrkesverksamma.</p>
+        <p>Stockholm 12 %, Göteborg 4,7 %, Malmö 2,8 %. 95,1 % finns i Sverige.</p>
+      </div>
+      <div class="card">
+        <h3 style="color:var(--c-ig)">Instagram</h3>
+        <p><b>83 % kvinnor</b> och 17 % män. Största åldersgruppen är 35–44 år, där kvinnor ensamma står för ungefär en tredjedel av alla följare. Det är i hög grad småbarns- och skolbarnsföräldrar.</p>
+        <p>Stockholm 13,6 %, Göteborg 5,9 %, Malmö 3,9 %. 97,5 % finns i Sverige.</p>
+      </div>
+    </div>
   </section>
 
   <section id="slutsats">
     <div class="sec-head"><h2>Samlad slutsats</h2></div>
-    <p class="sec-note">Perioden visar en låg men stabil bas under vårens första månader, en gradvis acceleration från april, ett kraftigt uppsving i maj–juni och, efter sommarens driftsuppehåll, en ny och ännu högre topp i augusti. September landade lägre men långt över vårens nivå. Mönstret återkommer på alla tre kanaler, vilket gör det till mer än en tillfällighet. Effekten syns också utanför kanalerna: Minuter-sidan är den näst mest besökta sidan på rbu.se, och namninsamlingen har <span id="nsSlutsats">över 1 250</span> underskrifter.</p>
+    <p class="sec-note" style="margin-bottom:8px">Från en låg bas i vintras har RBU:s kanaler vuxit kraftigt, med toppar i maj–juni och augusti. Hösten har varit lugnare, men Facebook ligger kvar över vårens nivå, och i november ökade länkklicken igen. Effekten syns också på rbu.se och i namninsamlingen.</p>
+    <details class="lasmer"><summary>Läs mer</summary><p class="sec-note">Perioden visar en låg men stabil bas under vårens första månader, en gradvis acceleration från april, ett kraftigt uppsving i maj–juni och, efter sommarens driftsuppehåll, en ny och ännu högre topp i augusti. September landade lägre men långt över vårens nivå. Oktober blev lugnare: Facebook höll sig klart över vårens nivå, Instagram var tillbaka på ungefär samma nivå som i maj och LinkedIn backade med bara två inlägg under månaden. November gav en ny topp i länkklick kring 23 november, medan visningar och följartillväxt fortsatte nedåt på båda Meta-kanalerna. Räknat som snitt per månad har Facebook sedan mars 160 % fler visningar och fem gånger fler nya följare än i januari–februari. Effekten syns också utanför kanalerna: rbu.se har hittills i år haft cirka 53 000 besökare, 34 % fler än under föregående period, Minuter-sidan är den näst mest besökta sidan, och namninsamlingen har <span id="nsSlutsats">över 1 300</span> underskrifter.</p></details>
     <div class="grid3">
       <div class="card">
         <h3>Kanalerna spelar olika roller</h3>
-        <p>Facebook står för flest visningar varje månad. Instagram ökar snabbare, och sedan augusti har Instagram fler interaktioner än Facebook. LinkedIn har gått från drygt 400 visningar i januari till 3 000–4 000 i månaden under hösten och är nu en aktiv påverkanskanal.</p>
+        <p>Facebook står för flest visningar varje månad. Instagram ökar snabbare och hade fler interaktioner än Facebook i augusti och september, men svänger också mer mellan månaderna. LinkedIn gick från drygt 400 visningar i januari till 3 000–4 000 i månaden i augusti och september. I oktober, med bara två inlägg, sjönk det till drygt 1 100, och i november räckte ett enda starkt inlägg för knappt 1 500. Räckvidden på LinkedIn följer alltså publiceringstakten tydligt. Samtidigt är det kanalen där RBU når beslutsfattare: drygt var fjärde följare har en chefs- eller ledningsroll.</p>
       </div>
       <div class="card">
         <h3>Ett trendskifte, inte en topp</h3>
-        <p>Uppgången sträcker sig över flera månader i rad (april–juni) och kom tillbaka i augusti–september, i stället för att vara en enskild viral händelse. På LinkedIn var engagemangsfrekvensen som högst i juli, trots lägre räckvidd.</p>
+        <p>Uppgången sträcker sig över flera månader i rad (april–juni) och kom tillbaka i augusti–september, i stället för att vara en enskild viral händelse. Det innehåll som drivit den, film, medlemsvittnesmål och opinion, ger mångdubbelt fler visningar och interaktioner men färre länkklick per inlägg. Att fler går vidare till rbu.se syns i stället i Google Analytics.</p>
       </div>
       <div class="card">
-        <h3>Juli är inte ett trendbrott</h3>
-        <p>Kontoret var stängt under juli. Nedgången i Meta-kanalerna mäter en period med medvetet lägre aktivitet, inte att strategin tappat kraft. Augusti bekräftar det: samtliga Meta-mått vände kraftigt uppåt igen, och september höll sig klart över vårens nivåer.</p>
+        <h3>Dippar som går att förklara</h3>
+        <p>Kontoret var stängt under juli. Nedgången i Meta-kanalerna mäter en period med medvetet lägre aktivitet, inte att strategin tappat kraft. Augusti bekräftar det: samtliga Meta-mått vände kraftigt uppåt igen. Oktober och november var lugnare. Facebook höll interaktionerna stabila och fick fler länkklick i november, och på LinkedIn hänger nedgången tydligt ihop med att bara två inlägg publicerades.</p>
       </div>
     </div>
   </section>
@@ -586,8 +632,8 @@ footer b{color:var(--on-dark);font-weight:600}
 
 <footer>
   <div class="wrap">
-    <p><b>Källor:</b> Meta Business Suite (Facebook &amp; Instagram, Resultat-vyn), LinkedIn Analytics-export, Later (Linkin.bio Analytics, @rburiks), Google Analytics (rbu.se), Mailchimp (namninsamlingen). Meta: 1 januari–30 september 2026. LinkedIn: 1 januari–30 september 2026 (sidanalys, innehålls- och besöksexport). Later: 1 januari–30 september 2026. Google Analytics: 1 januari–2 oktober 2026.</p>
-    <p style="margin-top:6px">RBU · Rapport och insikter, sociala medier · Januari–september 2026 · Underlag för intern spridning i teamet.</p>
+    <p><b>Källor:</b> Meta Business Suite (Facebook &amp; Instagram, Resultat-vyn), LinkedIn Analytics-export, Later (Linkin.bio Analytics, @rburiks), Google Analytics (rbu.se), Mailchimp (namninsamlingen). Meta: 1 januari–30 november 2026. LinkedIn: 1 januari–29 november 2026 (sidanalys, innehålls-, följar- och besöksexport). Later: 1 januari–30 november 2026. Google Analytics: 1 januari–2 oktober 2026, översikt för hela webbplatsen till 3 november 2026 och november separat (1–30 november).</p>
+    <p style="margin-top:6px">RBU · Rapport och insikter, sociala medier · Januari–november 2026 · Underlag för intern spridning i teamet.</p>
   </div>
 </footer>
 
@@ -596,8 +642,8 @@ footer b{color:var(--on-dark);font-weight:600}
 <script>
 (function(){
   "use strict";
-  var MONTHS = ["Jan","Feb","Mar","Apr","Maj","Jun","Jul","Aug","Sep"];
-  var MONTHS_LONG = ["Januari","Februari","Mars","April","Maj","Juni","Juli","Augusti","September"];
+  var MONTHS = ["Jan","Feb","Mar","Apr","Maj","Jun","Jul","Aug","Sep","Okt","Nov"];
+  var MONTHS_LONG = ["Januari","Februari","Mars","April","Maj","Juni","Juli","Augusti","September","Oktober","November"];
 
   var CH = {
     fb:{namn:"Facebook", varf:"--c-fb"},
@@ -617,28 +663,28 @@ footer b{color:var(--on-dark);font-weight:600}
 
   var D = {
     fb:{
-      foljare:[14,18,17,17,65,137,16,178,84],
-      besok:[536,629,473,487,1100,1800,738,1800,1700],
-      visningar:[59700,25300,25200,17000,65900,236800,46800,265500,141586],
-      rackvidd:[23600,11500,12600,7700,37400,110000,16000,185100,73692],
-      interaktioner:[532,207,350,343,1600,4100,815,3200,2400],
-      klick:[1300,265,96,22,357,994,116,380,344]
+      foljare:[14,18,17,17,65,137,16,178,84,125,64],
+      besok:[536,629,473,487,1100,1800,738,1800,1700,1100,837],
+      visningar:[59700,25300,25200,17000,65900,236800,46800,265500,141586,119800,78400],
+      rackvidd:[23600,11500,12600,7700,37400,110000,16000,185100,73692,71200,44800],
+      interaktioner:[532,207,350,343,1600,4100,815,3200,2400,1400,1400],
+      klick:[1300,265,96,22,357,994,116,380,344,276,346]
     },
     ig:{
-      foljare:[20,32,22,26,55,119,37,224,95],
-      besok:[148,168,159,211,560,975,451,953,820],
-      visningar:[8224,21592,13334,15511,39356,102732,17073,254202,130925],
-      rackvidd:[1500,10000,4200,4800,20600,49500,6500,169500,64700],
-      interaktioner:[192,249,230,381,1200,2500,455,4700,3200],
-      klick:[17,141,101,0,23,42,1,12,46]
+      foljare:[20,32,22,26,55,119,37,224,95,93,41],
+      besok:[148,168,159,211,560,975,451,953,820,597,312],
+      visningar:[8224,21592,13334,15511,39356,102732,17073,254202,130925,34579,26369],
+      rackvidd:[1500,10000,4200,4800,20600,49500,6500,169500,64700,10300,7700],
+      interaktioner:[192,249,230,381,1200,2500,455,4700,3200,1200,772],
+      klick:[17,141,101,0,23,42,1,12,46,23,58]
     },
     li:{
-      foljare:[2,15,18,13,17,16,16,10,21],
-      besok:[25,59,65,50,47,136,16,22,58],
-      visningar:[417,704,1062,1151,2838,3218,1996,3967,3473],
-      rackvidd:[210,301,561,616,1912,1379,1176,2690,2086],
-      interaktioner:[7,43,26,47,87,102,67,116,96],
-      klick:[14,32,28,70,162,203,259,215,137]
+      foljare:[2,15,18,13,17,16,16,10,21,4,9],
+      besok:[25,59,65,50,47,136,16,22,58,9,15],
+      visningar:[417,704,1062,1151,2838,3218,1996,3967,3473,1155,1485],
+      rackvidd:[210,301,561,616,1912,1379,1176,2690,2086,755,1026],
+      interaktioner:[7,43,26,47,87,102,67,116,96,24,42],
+      klick:[14,32,28,70,162,203,259,215,137,127,11]
     }
   };
 
@@ -651,10 +697,19 @@ footer b{color:var(--on-dark);font-weight:600}
     "Tillväxten från maj håller i sig och stärks ytterligare, två månader i rad med kraftig, sammanhållen ökning på i praktiken alla mått. Att uppgången sträcker sig över två månader talar för ett verkligt trendskifte.",
     "Kontoret var stängt under juli, vilket är den sannolika huvudförklaringen till nedgången i Meta-kanalerna. På LinkedIn fortsatte däremot klicken uppåt och engagemangsfrekvensen var periodens högsta, 16,3 %.",
     "Periodens starkaste månad på Meta, med bred marginal. Facebooks visningar ökade 467 % mot juli och Instagrams innehållsinteraktioner 933 %, med en tydlig topp kring 16 augusti på båda kanalerna samtidigt. Mönstret pekar mot ett enskilt inlägg med mycket stor spridning snarare än en jämn uppgång, vilket är värt att kartlägga. LinkedIn hade också sin starkaste månad hittills, med 3 967 visningar och 116 interaktioner. Toppen drevs av inlägget ”Om jag som förälder inte finns kvar en dag, vem tar då striden?” den 17 augusti, årets mest visade LinkedIn-inlägg med 2 231 visningar.",
-    "September landar lägre än rekordmånaden augusti, men klart över vårens nivåer. Facebook fick 141 586 visningar och Instagram 130 925, ungefär hälften av augusti men två till tre gånger mer än i maj. Kurvan har två tydliga toppar, kring 3 och 23 september. Den första bars av valkompass-innehållet, den andra av inlägget ”Tänk om VAB bedömdes som …” den 23 september, med 94 719 visningar, 861 gillamarkeringar och 429 delningar på Facebook. Samma dag toppade bio-länken i Later, som fick 117 sidvisningar och 85 knappklick under månaden. Instagrams länkklick ökade från 12 till 46. På LinkedIn blev det 3 473 visningar, 2 086 unika visningar, 96 interaktioner och 137 klick. Augusti hade fler klick (215), men där stod ett enda inlägg den 17 augusti för 136 av dem. Räknat utan det inlägget fick september fler klick än augusti. Sidbesöken på LinkedIn ökade också, från 22 till 58, och nya följare från 10 till 21, årets högsta."
+    "September landar lägre än rekordmånaden augusti, men klart över vårens nivåer. Facebook fick 141 586 visningar och Instagram 130 925, ungefär hälften av augusti men två till tre gånger mer än i maj. Kurvan har två tydliga toppar, kring 3 och 23 september. Den första bars av valkompass-innehållet, den andra av inlägget ”Tänk om VAB bedömdes som …” den 23 september, med 94 719 visningar, 861 gillamarkeringar och 429 delningar på Facebook. Samma dag toppade bio-länken i Later, som fick 117 sidvisningar och 85 knappklick under månaden. Instagrams länkklick ökade från 12 till 46. På LinkedIn blev det 3 473 visningar, 2 086 unika visningar, 96 interaktioner och 137 klick. Augusti hade fler klick (215), men där stod ett enda inlägg den 17 augusti för 136 av dem. Räknat utan det inlägget fick september fler klick än augusti. Sidbesöken på LinkedIn ökade också, från 22 till 58, och nya följare från 10 till 21, årets högsta.",
+    "Oktober blev en lugnare månad, framför allt på Instagram. Facebook höll ändå en stabil nivå: 119 800 visningar, 15 % färre än i september men nästan dubbelt så många som i maj, och 125 nya följare, fler än i september (84). Aktiviteten på Facebook var störst i slutet av månaden, kring 27–30 oktober, med en tydlig topp i länkklick runt 28 oktober. Totalt blev det 276 länkklick, 20 % färre än i september. Instagram backade mer, till 34 579 visningar och 10 300 i räckvidd, ungefär en fjärdedel av septembers nivå och strax under maj. Topparna kom kring 7 och 22 oktober. Följartillväxten på Instagram fortsatte ändå, med 93 nya följare. På LinkedIn publicerades bara två inlägg i oktober, om DO-anmälningarna den 8 oktober och om enkäten om föräldrars hälsa den 28 oktober. Det gav 1 155 visningar, 755 unika visningar och 24 interaktioner, ungefär en tredjedel av septembers nivå och den lägsta sedan april. Klicken höll däremot i sig, 127 mot 137 i september. Enkätinlägget nådde flest, med 357 visningar, medan DO-inlägget fick flest klick (28) och högst engagemangsfrekvens (15 %). LinkedIn fick bara 4 nya följare, årets lägsta efter januari, också det i linje med den låga publiceringstakten. Sidbesöken på LinkedIn föll till 9, från 58 i september. Bio-länken i Later fick 85 sidvisningar och 53 knappklick, färre än i september (117 och 85). Den andra toppen, kring 22 oktober, sammanföll med Instagrams topp samma dag.",
+    "November präglades av en tydlig topp kring 23 november, då länkklicken steg kraftigt på både Facebook och Instagram. Toppen drevs av inlägget ”Lucas är 20 år och lever med en omfattande …” den 23 november, som ensamt stod för 324 av månadens 346 länkklick på Facebook. Det nådde 5 163 tittare och fick 10 300 visningar, 183 interaktioner och 59 delningar, månadens mest delade inlägg. Månadens mest visade inlägg var reelen ”Vem ska hjälpa barnen när pengarna …” den 12 november, med 12 927 visningar och 287 gillamarkeringar. Facebook fick 346 länkklick, 26 % fler än i oktober, och Instagram 58, mer än dubbelt så många som månaden innan. Interaktionerna på Facebook låg kvar på oktobers nivå, cirka 1 400, medan Instagram backade till 26 369 visningar, 7 700 i räckvidd och 772 interaktioner. Följartillväxten saktade in: 64 nya följare på Facebook och 41 på Instagram, ungefär hälften av oktober. Besöken på profilerna minskade också, till 837 på Facebook och 312 på Instagram. I slutet av månaden fick julinlägget ”Önskelistan 2026: Vad önskar sig barn egentligen till jul?” den 29 november mest spridning, med 1 800 visningar och 23 delningar på Facebook och 2 200 på Instagram, där det också fick 93 gillamarkeringar. På LinkedIn publicerades ett enda inlägg, den 6 november om övergångsbudgeten och personlig assistans (”6 dagar kvar!”). Det nådde 1 242 visningar, 37 gillamarkeringar och 8 delningar. Månaden fick totalt 1 485 visningar, 1 026 unika visningar och 42 interaktioner, mer än i oktober trots färre inlägg. Klicken föll däremot till 11, eftersom inlägget inte drev trafik vidare på samma sätt. LinkedIn fick 9 nya följare och 15 sidvisningar. Facebook fick 78 400 visningar och 44 800 tittare, ungefär en tredjedel färre än i oktober men fortfarande mer än i maj. Den högsta toppen kom kring 23 november, samma dag som Lucas-inlägget. Bio-länken i Later var nästan stilla, med 15 sidvisningar och 4 knappklick, så klicktoppen kom från länkar direkt i inläggen. På rbu.se kom totalt cirka 990 besökare från Facebook och Instagram under månaden. Webbplatsens topp den 21 november består troligen av skräptrafik från robotar och har inget med inläggen att göra."
   ];
 
-  var state = { ch:"all", metric:"visningar", indexed:false, nojuly:false, sel:8 };
+  var KORT = [null,null,null,null,null,null,null,
+    "Årets starkaste månad på Meta, driven av ett inlägg med mycket stor spridning kring 16 augusti. LinkedIn hade också sin bästa månad hittills.",
+    "Lägre än rekordmånaden augusti men klart över våren. Två toppar: valkompassen kring 3 september och VAB-inlägget den 23 september.",
+    "En lugnare månad. Facebook höll en stabil nivå och fick fler nya följare än i september, medan Instagram och LinkedIn backade. LinkedIn hade bara två inlägg.",
+    "Länkklicken ökade kraftigt kring 23 november tack vare Lucas-inlägget, som ensamt gav 324 länkklick, medan visningar och följartillväxt backade. Julinlägget Önskelistan 2026 fick mest spridning i slutet av månaden. På LinkedIn räckte ett enda inlägg om övergångsbudgeten för fler visningar än i oktober."
+  ];
+
+  var state = { ch:"all", metric:"visningar", indexed:false, nojuly:false, logscale:true, sel:10 };
 
   var nf = new Intl.NumberFormat("sv-SE");
   function fmt(v){
@@ -709,13 +764,14 @@ footer b{color:var(--on-dark);font-weight:600}
     }
 
     if(state.metric==="klick" && state.ch==="all"){
-      note.textContent = "Kanalerna mäter klick på olika sätt, så de visas var för sig i stället för som en summa. Meta räknar bara klick på länkar i inlägg, LinkedIn räknar alla klick på inlägget och Later räknar klick via bio-länken." + (state.nojuly ? " Juli är exkluderad." : "");
-      scope.textContent = "Per kanal";
+      note.textContent = "Länkklick från Facebook och Instagram är sammanslagna: klick på länkar i inlägg (Meta) plus klick via bio-länken på Instagram (Later). LinkedIn visas för sig, eftersom LinkedIn räknar alla klick på ett inlägg och inte bara länkklick." + (state.nojuly ? " Juli är exkluderad för Meta och LinkedIn, men går inte att räkna bort i Later." : "");
+      scope.textContent = "Meta + bio-länken";
+      var metaK = sum(mask(D.fb.klick), lastIdx()) + sum(mask(D.ig.klick), lastIdx()), laterK = 403+193;
       var ct = [
-        {lab:"Facebook, länkklick i inlägg", val:sum(mask(D.fb.klick), lastIdx()), col:css("--c-fb"), meta:"januari–september"+(state.nojuly?", utan juli":"")},
-        {lab:"Instagram, länkklick i inlägg", val:sum(mask(D.ig.klick), lastIdx()), col:css("--c-ig"), meta:"januari–september"+(state.nojuly?", utan juli":"")},
-        {lab:"LinkedIn, klick", val:sum(mask(D.li.klick), lastIdx()), col:css("--c-li"), meta:"januari–september"+(state.nojuly?", utan juli":"")},
-        {lab:"Bio-länken (Later)", val:346+173, col:css("--rbu"), meta:"346 knappklick och 173 inläggsklick, januari–september"+(state.nojuly?", juli går inte att räkna bort":"")}
+        {lab:"Facebook + Instagram, alla länkklick", val:metaK+laterK, col:css("--rbu"), meta:"i inlägg och via bio-länken, januari–november"},
+        {lab:"Varav länkklick i inlägg", val:metaK, col:css("--c-fb"), meta:"Facebook " + nf.format(sum(mask(D.fb.klick), lastIdx())) + ", Instagram " + nf.format(sum(mask(D.ig.klick), lastIdx()))},
+        {lab:"Varav bio-länken (Later)", val:laterK, col:css("--c-ig"), meta:"403 knappklick och 193 inläggsklick, januari–november"},
+        {lab:"LinkedIn, klick", val:sum(mask(D.li.klick), lastIdx()), col:css("--c-li"), meta:"alla klick på inlägg, januari–november"+(state.nojuly?", utan juli":"")}
       ];
       ct.forEach(function(t){
         var d = el("div","kpi");
@@ -732,7 +788,7 @@ footer b{color:var(--on-dark);font-weight:600}
     for(var i=0;i<MONTHS.length;i++){
       var s=0,n=0;
       chs.forEach(function(c){ var v=mask(series(c,state.metric))[i]; if(v!==null&&v!==undefined){s+=v;n++;} else anyNull=true; });
-      comb.push(n?s:null);
+      comb.push(n===chs.length?s:null);
     }
 
     var total = sum(comb, end);
@@ -742,10 +798,10 @@ footer b{color:var(--on-dark);font-weight:600}
     var delta = (pre && post) ? (post-pre)/pre*100 : null;
 
     var tiles = [
-      {lab:"Perioden totalt", val:fmt(total), meta:"Januari–september" + (state.nojuly?", utan juli":"") + (anyNull?" · vissa månader saknas":"")},
+      {lab:"Perioden totalt", val:fmt(total), meta:"Januari–november" + (state.nojuly?", utan juli":"") + (anyNull?" · vissa månader saknas":"")},
       {lab:"Toppmånad", val:fmt(peakV), meta:MONTHS_LONG[peakI] + " 2026", color:"var(--rbu)"},
       {lab:"Snitt jan–feb", val:fmt(pre), meta:"per månad, före omställningen"},
-      {lab:"Snitt mars–sep", val:fmt(post), meta:"per månad", delta:delta}
+      {lab:"Snitt mars–nov", val:fmt(post), meta:"per månad", delta:delta}
     ];
     tiles.forEach(function(t){
       var d = el("div","kpi");
@@ -784,65 +840,101 @@ footer b{color:var(--on-dark);font-weight:600}
     if(m<=0) return 10;
     var mag = Math.pow(10, Math.floor(Math.log10(m)));
     var n = m/mag;
-    var step = n<=1?1:n<=2?2:n<=2.5?2.5:n<=5?5:10;
+    var step = n<=1?1:n<=1.5?1.5:n<=2?2:n<=2.5?2.5:n<=3?3:n<=4?4:n<=5?5:n<=6?6:n<=8?8:10;
     return step*mag;
   }
 
   function renderChart(){
     var S = chartSeries();
     var W = Math.max(320, chartBox.clientWidth || 720);
-    var H = W < 560 ? 260 : 320;
+    var multi = S.length > 1 && !state.indexed;
     var padL = W<560?44:56, padR=16, padT=16, padB=30;
     var n = lastIdx()+1;
-    var innerW = W-padL-padR, innerH = H-padT-padB;
+    var innerW = W-padL-padR;
+    var cmp = function(v){ return v>=10000 ? nf.format(Math.round(v/1000))+' tn' : nf.format(Math.round(v)); };
     var step = n>1 ? innerW/(n-1) : innerW;
-
-    var max=0;
-    S.forEach(function(s){ s.vals.forEach(function(v){ if(v!==null && v>max) max=v; }); });
-    max = niceMax(max);
+    var panels = multi ? S.map(function(s){ return [s]; }) : [S];
+    var ph = multi ? (W<560?120:160) : ((W<560?260:320)-padT-padB);
+    var gap = multi ? 52 : 0;
+    if(multi) padT = 30;
+    var H = padT + panels.length*ph + (panels.length-1)*gap + padB;
 
     var x = function(i){ return padL + i*step; };
-    var y = function(v){ return padT + innerH - (v/max)*innerH; };
-
     var svg = ['<svg viewBox="0 0 '+W+' '+H+'" width="'+W+'" height="'+H+'" role="presentation">'];
     var grid = css("--line-soft"), lineC = css("--line"), t3 = css("--text-3"), t2 = css("--text-2");
+    var font = 'font-family="Inter, Helvetica, sans-serif"';
+    var overallMax = 0;
 
-    for(var t=0;t<=4;t++){
-      var v = max*t/4, yy = y(v);
-      svg.push('<line x1="'+padL+'" y1="'+yy.toFixed(1)+'" x2="'+(W-padR)+'" y2="'+yy.toFixed(1)+'" stroke="'+(t===0?lineC:grid)+'" stroke-width="1"/>');
-      svg.push('<text x="'+(padL-8)+'" y="'+(yy+4).toFixed(1)+'" text-anchor="end" font-size="11" font-family="Source Sans 3, sans-serif" fill="'+t3+'">'+(state.indexed?Math.round(v):nf.format(Math.round(v)))+'</text>');
-    }
-
-    // selected month guide
-    if(state.sel<=lastIdx()){
-      svg.push('<line x1="'+x(state.sel).toFixed(1)+'" y1="'+padT+'" x2="'+x(state.sel).toFixed(1)+'" y2="'+(padT+innerH)+'" stroke="'+css("--rbu")+'" stroke-width="1.5" stroke-dasharray="3 3" opacity=".65"/>');
-    }
-
-    for(var i=0;i<n;i++){
-      svg.push('<text x="'+x(i).toFixed(1)+'" y="'+(H-9)+'" text-anchor="middle" font-size="11.5" font-weight="'+(i===state.sel?"700":"400")+'" font-family="Source Sans 3, sans-serif" fill="'+(i===state.sel?css("--text"):t2)+'">'+MONTHS[i]+'</text>');
-    }
-
-    S.forEach(function(s){
-      var seg=[], cur=[];
-      s.vals.forEach(function(v,i){
-        if(v===null){ if(cur.length){seg.push(cur);cur=[];} }
-        else cur.push([x(i),y(v)]);
-      });
-      if(cur.length) seg.push(cur);
-      seg.forEach(function(p){
-        if(p.length===1){
-          svg.push('<circle cx="'+p[0][0].toFixed(1)+'" cy="'+p[0][1].toFixed(1)+'" r="3.5" fill="'+s.color+'"/>');
-        } else {
-          svg.push('<polyline points="'+p.map(function(q){return q[0].toFixed(1)+","+q[1].toFixed(1);}).join(" ")+'" fill="none" stroke="'+s.color+'" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>');
+    panels.forEach(function(P, pi){
+      var top = padT + pi*(ph+gap);
+      var max=0;
+      P.forEach(function(s){ s.vals.forEach(function(v){ if(v!==null && v>max) max=v; }); });
+      var useLog = state.logscale && !state.indexed;
+      var lo = 0, tv = [];
+      if(useLog){
+        var mn = Infinity; P.forEach(function(s){ s.vals.forEach(function(v){ if(v!==null && v>0 && v<mn) mn=v; }); });
+        if(!isFinite(mn)) mn = 1;
+        lo = mn/1.2; max = Math.max(max*1.12, lo*2);
+        var lE = Math.floor(Math.log10(lo)), hE = Math.ceil(Math.log10(max));
+        for(var e=lE; e<=hE; e++){ [1,2,5].forEach(function(m){ var tvv=m*Math.pow(10,e); if(tvv>=lo && tvv<=max) tv.push(tvv); }); }
+        if(tv.length>5) tv = tv.filter(function(q,qi){ return qi%2===tv.length%2; });
+      } else { max = niceMax(max); }
+      if(max>overallMax) overallMax=max;
+      var y = useLog
+        ? function(v){ var vv = Math.max(v, lo); return top + ph - (Math.log10(vv)-Math.log10(lo))/(Math.log10(max)-Math.log10(lo))*ph; }
+        : function(v){ return top + ph - (v/max)*ph; };
+      if(multi && pi>0){ svg.push('<line x1="0" y1="'+(top-gap/2-6)+'" x2="'+W+'" y2="'+(top-gap/2-6)+'" stroke="'+lineC+'" stroke-width="1"/>'); }
+      if(state.sel<=lastIdx()){ var bx0=Math.max(padL,x(state.sel)-step/2), bx1=Math.min(W-padR,x(state.sel)+step/2); svg.push('<rect x="'+bx0.toFixed(1)+'" y="'+top+'" width="'+(bx1-bx0).toFixed(1)+'" height="'+ph+'" fill="'+css('--rbu-soft')+'" opacity=".55"/>'); }
+      var ticks = multi ? 2 : 4;
+      var tvals = useLog ? tv : []; if(!useLog){ for(var t0=0;t0<=ticks;t0++) tvals.push(max*t0/ticks); }
+      for(var t=0;t<tvals.length;t++){
+        var v = tvals[t], yy = y(v);
+        svg.push('<line x1="'+padL+'" y1="'+yy.toFixed(1)+'" x2="'+(W-padR)+'" y2="'+yy.toFixed(1)+'" stroke="'+(t===0?lineC:grid)+'" stroke-width="1"/>');
+        svg.push('<text x="'+(padL-8)+'" y="'+(yy+4).toFixed(1)+'" text-anchor="end" font-size="11" '+font+' fill="'+t3+'">'+(state.indexed?Math.round(v):(v>=10000?nf.format(Math.round(v/1000))+' tn':nf.format(Math.round(v))))+'</text>');
+      }
+      if(multi){
+        var sv = P[0].vals, pk=-1, pkI=0; sv.forEach(function(v,i){ if(v!==null&&v>pk){pk=v;pkI=i;} });
+        svg.push('<text x="'+padL+'" y="'+(top-12)+'" font-size="14" font-weight="700" '+font+' fill="'+P[0].color+'">'+P[0].namn+'</text>');
+        var pre0 = avg(sv,0,1), post0 = avg(sv,2,lastIdx());
+        if(pre0 && post0!==null){
+          var dd = (post0-pre0)/pre0*100;
+          svg.push('<text x="'+(W-padR)+'" y="'+(top-12)+'" text-anchor="end" font-size="'+(W<560?11.5:12.5)+'" font-weight="700" '+font+' fill="'+(dd>=0?css('--pos'):css('--neg'))+'">'+(dd>0?'+':'')+nf.format(Math.round(dd))+' %'+(W<560?' sedan mars':' per månad sedan mars')+'</text>');
+          var by = y(pre0);
+          svg.push('<line x1="'+padL+'" y1="'+by.toFixed(1)+'" x2="'+(W-padR)+'" y2="'+by.toFixed(1)+'" stroke="'+t3+'" stroke-width="1.2" stroke-dasharray="5 4"/>');
+          svg.push('<text x="'+(padL+4)+'" y="'+(by-5).toFixed(1)+'" font-size="10.5" '+font+' fill="'+t3+'" stroke="'+css('--surface')+'" stroke-width="3" paint-order="stroke">snitt jan–feb</text>');
         }
-      });
-      s.vals.forEach(function(v,i){
-        if(v===null) return;
-        var isSel = i===state.sel, isEnd = i===lastIdx();
-        var r = isSel?5.5:(isEnd?4.5:3);
-        svg.push('<circle cx="'+x(i).toFixed(1)+'" cy="'+y(v).toFixed(1)+'" r="'+r+'" fill="'+(isSel||isEnd?s.color:css("--surface"))+'" stroke="'+s.color+'" stroke-width="2"/>');
+      }
+      if(!multi && state.sel<=lastIdx()){
+        svg.push('<line x1="'+x(state.sel).toFixed(1)+'" y1="'+top+'" x2="'+x(state.sel).toFixed(1)+'" y2="'+(top+ph)+'" stroke="'+css("--rbu")+'" stroke-width="1.5" stroke-dasharray="3 3" opacity=".65"/>');
+      }
+      P.forEach(function(s){
+        var seg=[], cur=[];
+        s.vals.forEach(function(v,i){
+          if(v===null){ if(cur.length){seg.push(cur);cur=[];} }
+          else cur.push([x(i),y(v)]);
+        });
+        if(cur.length) seg.push(cur);
+        if(multi) seg.forEach(function(p){ if(p.length>1) svg.push('<polygon points="'+p[0][0].toFixed(1)+','+(top+ph)+' '+p.map(function(q){return q[0].toFixed(1)+','+q[1].toFixed(1);}).join(' ')+' '+p[p.length-1][0].toFixed(1)+','+(top+ph)+'" fill="'+s.color+'" opacity=".10"/>'); });
+        seg.forEach(function(p){
+          if(p.length===1){
+            svg.push('<circle cx="'+p[0][0].toFixed(1)+'" cy="'+p[0][1].toFixed(1)+'" r="3.5" fill="'+s.color+'"/>');
+          } else {
+            svg.push('<polyline points="'+p.map(function(q){return q[0].toFixed(1)+","+q[1].toFixed(1);}).join(" ")+'" fill="none" stroke="'+s.color+'" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>');
+          }
+        });
+        s.vals.forEach(function(v,i){
+          if(v===null) return;
+          var isSel = i===state.sel, isEnd = i===lastIdx();
+          var r = isSel?5.5:(isEnd?4.5:3);
+          svg.push('<circle cx="'+x(i).toFixed(1)+'" cy="'+y(v).toFixed(1)+'" r="'+r+'" fill="'+(isSel||isEnd?s.color:css("--surface"))+'" stroke="'+s.color+'" stroke-width="2"/>');
+          if(multi && isSel){ var anc = i===0?'start':(i===lastIdx()?'end':'middle'); svg.push('<text x="'+x(i).toFixed(1)+'" y="'+(y(v)-10).toFixed(1)+'" text-anchor="'+anc+'" font-size="12.5" font-weight="700" '+font+' fill="'+css('--text')+'" stroke="'+css('--surface')+'" stroke-width="3" paint-order="stroke">'+(state.indexed?Math.round(v):cmp(v))+'</text>'); }
+        });
       });
     });
+
+    for(var i=0;i<n;i++){
+      svg.push('<text x="'+x(i).toFixed(1)+'" y="'+(H-9)+'" text-anchor="middle" font-size="11.5" font-weight="'+(i===state.sel?"700":"400")+'" '+font+' fill="'+(i===state.sel?css("--text"):t2)+'">'+MONTHS[i]+'</text>');
+    }
     svg.push('</svg>');
     chartBox.innerHTML = svg.join("");
     chartBox.__geom = {padL:padL, step:step, n:n};
@@ -850,15 +942,18 @@ footer b{color:var(--on-dark);font-weight:600}
     var mdef = METRICS[state.metric];
     document.getElementById("clickNote").hidden = !(state.metric==="klick" && state.ch!=="li");
     document.getElementById("chartTitle").textContent = mdef.lab + " över tid";
-    document.getElementById("chartSub").textContent = (state.indexed ? "Index, januari = 100" : "Absoluta tal") + " · januari–september 2026" + (state.nojuly ? " · juli exkluderad" : "");
+    document.getElementById("chartSub").textContent = (state.indexed ? "Index, januari = 100" : ((state.logscale ? "Logaritmisk skala" : "Absoluta tal") + (multi ? ", varje kanal med egen skala" : ""))) + " · januari–november 2026" + (state.nojuly ? " · juli exkluderad" : "");
 
     var lg = document.getElementById("legend"); lg.innerHTML="";
-    S.forEach(function(s){
+    if(!multi) S.forEach(function(s){
       var sp = el("span"); var i2 = el("i"); i2.style.background = s.color;
       sp.appendChild(i2); sp.appendChild(document.createTextNode(s.namn)); lg.appendChild(sp);
     });
     if(!S.length){ lg.appendChild(el("span",null,"Inget månadsvis underlag för detta mätetal")); }
-    chartBox.setAttribute("aria-label", mdef.lab + " per månad januari till september 2026 för " + (S.length?S.map(function(s){return s.namn;}).join(", "):"ingen kanal") + ". Vald månad: " + MONTHS_LONG[state.sel] + ".");
+    var sh = document.getElementById("scaleHint");
+    sh.hidden = !(multi || (state.logscale && !state.indexed));
+    sh.textContent = (state.logscale && !state.indexed ? "Skalan är logaritmisk: en fördubbling ser lika stor ut oavsett om den sker från 13 tusen eller 130 tusen. Stäng av Visa skillnader tydligare för en vanlig skala. " : "") + (multi ? "Varje kanal har en egen skala, så att variationen syns även för LinkedIn. Den streckade linjen visar snittet per månad i januari–februari, före omställningen, och procenten visar hur mycket högre snittet har varit sedan mars. Slå på Index för att jämföra kanalerna i samma diagram." : "");
+    chartBox.setAttribute("aria-label", mdef.lab + " per månad januari till november 2026 för " + (S.length?S.map(function(s){return s.namn;}).join(", "):"ingen kanal") + (multi ? ", en kurva per kanal med egen skala" : "") + ". Vald månad: " + MONTHS_LONG[state.sel] + ".");
   }
 
   function pickFromX(clientX){
@@ -913,7 +1008,7 @@ footer b{color:var(--on-dark);font-weight:600}
     right.appendChild(vals);
     var k = KOMMENTAR[i];
     var c = el("div","r-comment");
-    if(k){ c.innerHTML = "<b>Expertkommentar.</b> " + k; }
+    if(k){ c.innerHTML = "<p><b>Expertkommentar.</b> " + (KORT[i] || k) + "</p>" + (KORT[i] ? "<details class=\"lasmer\"><summary>Läs mer</summary><p>" + k + "</p></details>" : ""); }
     else { c.textContent = "Ingen expertkommentar för januari i underlaget. Månaden utgör jämförelsebas."; }
     right.appendChild(c);
     box.appendChild(right);
@@ -927,7 +1022,7 @@ footer b{color:var(--on-dark);font-weight:600}
       var t = el("table");
       var cap = el("caption");
       var dot = el("span","dot"); dot.style.background = css(CH[c].varf);
-      cap.appendChild(dot); cap.appendChild(document.createTextNode(CH[c].namn + " · januari–september 2026"));
+      cap.appendChild(dot); cap.appendChild(document.createTextNode(CH[c].namn + " · januari–november 2026"));
       t.appendChild(cap);
       var thead = el("thead"), hr = el("tr");
       hr.appendChild(el("th","","Nyckeltal"));
@@ -965,14 +1060,16 @@ footer b{color:var(--on-dark);font-weight:600}
     var box = document.getElementById("cmp"); box.innerHTML="";
     var c = state.ch==="all" ? "fb" : state.ch;
     document.getElementById("cmpScope").textContent = CH[c].namn;
-    document.getElementById("cmpNote").textContent =
-      "Snittvärde per månad mars–september" + (state.nojuly?" utan juli":"") + " jämfört med snittvärde per månad januari–februari för " + CH[c].namn +
+    document.getElementById("cmpNote").textContent = "Snitt per månad mars–november jämfört med januari–februari för " + CH[c].namn + (state.nojuly?", utan juli":"") + ". Klick ingår inte, eftersom januari var en avvikelse och klicken via bio-länken saknas per månad.";
+    document.getElementById("cmpMore").textContent =
+      "Snittvärde per månad mars–november" + (state.nojuly?" utan juli":"") + " jämfört med snittvärde per månad januari–februari för " + CH[c].namn +
       ", räknat direkt från månadssiffrorna ovan. Månader utan värde i underlaget räknas inte med." +
       (state.ch==="all" ? " Välj kanal högst upp för att byta." : "") +
-      (c!=="li" ? " Länkklick i inlägg räknar inte klick via bio-länken i Later, som ökat under samma period." : "");
+      " Januari hade ovanligt många länkklick, och sedan våren går många klick via bio-länken i Later, som inte finns per månad. Det mått som bäst visar hur många som går vidare från sociala medier är Google Analytics: cirka 5 500 personer kom till rbu.se från Facebook och Instagram 1 januari–2 oktober.";
     var end = lastIdx();
     var col = css(CH[c].varf);
     METRIC_ORDER.forEach(function(mk){
+      if(mk==="klick") return;
       var s = mask(series(c, mk)); if(!s) return;
       var pre = avg(s,0,1), post = avg(s,2,end);
       if(pre===null || post===null) return;
@@ -980,7 +1077,7 @@ footer b{color:var(--on-dark);font-weight:600}
       var row = el("div","cmp-row");
       row.appendChild(el("div","cmp-name", METRICS[mk].per[c]));
       var bars = el("div","cmp-bars");
-      [["Jan–feb",pre,0.35],["Mars–sep",post,1]].forEach(function(b){
+      [["Jan–feb",pre,0.35],["Mars–nov",post,1]].forEach(function(b){
         var bar = el("div","bar");
         bar.appendChild(el("span","tag",b[0]));
         var track = el("div","track"), fill = el("div","fill");
@@ -1001,7 +1098,7 @@ footer b{color:var(--on-dark);font-weight:600}
   }
 
   /* ---------- statusläge ---------- */
-  var ST = { fb:6400, ig:2467, li:686, egenLab:"", egenVal:1254, av:"", kommentar:"", tid:"2026-10-16T13:42:39.799Z" };
+  var ST = { fb:6672, ig:2562, li:700, egenLab:"", egenVal:1342, av:"", kommentar:"Avläst 1 december", tid:"2026-12-01T10:06:26.908Z" };
   var stDoc = null, stLive = false;
 
   function parseNum(s){
@@ -1098,7 +1195,7 @@ footer b{color:var(--on-dark);font-weight:600}
 
 
   /* ---------- namninsamlingen ---------- */
-  var NS = { totalt:1254, andel:16, netto:160, nya:484, epost:1174, av:"", tid:"2026-10-16T13:42:39.799Z" };
+  var NS = { totalt:1342, andel:1.9, netto:25, nya:null, epost:1328, av:"", tid:"2026-12-02T13:22:00.000Z" };
   var nsDoc = null;
   function renderNS(){
     var box = document.getElementById("nsCards"); box.innerHTML="";
@@ -1132,9 +1229,10 @@ footer b{color:var(--on-dark);font-weight:600}
     if(NS.totalt){
       var fl = Math.floor(NS.totalt/50)*50;
       document.getElementById("nsSlutsats").textContent = (NS.totalt===fl ? "" : "över ") + nf.format(fl);
+      document.getElementById("nsAndelText").textContent = "";
       if(NS.nya){
         var andel = Math.round(NS.nya/NS.totalt*100);
-        document.getElementById("nsAndelText").textContent = "Ungefär " + andel + " % av alla underskrifter har kommit in under de senaste tre månaderna";
+        document.getElementById("nsAndelText").textContent = "Ungefär " + andel + " % av alla underskrifter har kommit in under de senaste tre månaderna.";
       }
     }
     document.getElementById("nsStampTop").textContent = "Från Mailchimp, listan för valkampanjens namnunderskrifter" + (NS.tid ? ", avläst " + new Date(NS.tid).toLocaleDateString("sv-SE",{day:"numeric",month:"long",year:"numeric"}) : "") + ".";
@@ -1550,6 +1648,8 @@ footer b{color:var(--on-dark);font-weight:600}
   });
   document.getElementById("metric").addEventListener("change", function(e){ state.metric = e.target.value; renderAll(); });
   document.getElementById("indexed").addEventListener("change", function(e){ state.indexed = e.target.checked; renderChart(); });
+  document.getElementById("logscale").checked = true; state.logscale = true;
+  document.getElementById("logscale").addEventListener("change", function(e){ state.logscale = e.target.checked; renderChart(); });
   document.getElementById("nojuly").addEventListener("change", function(e){
     state.nojuly = e.target.checked;
     if(state.sel > lastIdx()) state.sel = lastIdx();
@@ -1568,5 +1668,6 @@ footer b{color:var(--on-dark);font-weight:600}
   renderAll();
 })();
 </script>
+
 
 </body></html>
